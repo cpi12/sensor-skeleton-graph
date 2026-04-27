@@ -119,22 +119,7 @@ Generate a skeleton sequence from a pair of sensor files.
   python3 generate.py --phone_file ./Cleaned/Phone/S51A10T05.csv --watch_file ./Cleaned/Watch/S51A10T05.csv --activity 10
 ```
 
-`--activity` is the **original activity code** :
-
-| Code | Activity | Type |
-|------|----------|------|
-| 1 | Drink Water | ADL |
-| 2 | Eat Meal | ADL |
-| 3 | Walking | ADL |
-| 5 | Sweeping Floor | ADL |
-| 6 | Washing Hand | ADL |
-| 7 | Waving Hand | ADL |
-| 8 | TUG/Walking | ADL |
-| 9 | Sit Down | ADL |
-| 10 | Backfall | Fall |
-| 11 | Frontfall | Fall |
-| 13 | Rightfall | Fall |
-| 14 | Rotatefall | Fall |
+`--activity` is the **original activity code** 
 
 Output: GIF saved to `./gif_tl/generated_<ActivityName>.gif`
 
